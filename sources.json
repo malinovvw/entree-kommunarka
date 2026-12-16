@@ -1,0 +1,25 @@
+{
+  "verified": "2026-12-16",
+  "source": "https://yandex.ru/maps/org/entree/70510364630/",
+  "name": "Entrée",
+  "address": "Москва, Коммунарка, Скандинавский бульвар, 1, корп. 1",
+  "phone": "+7 (985) 489-62-85",
+  "hours": "Пн–Пт 08:00–22:00; Сб–Вс 09:00–22:00",
+  "confirmedFeatures": [
+    "Кондитерская",
+    "Пекарня",
+    "Wi-Fi"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/19547455/2a0000019eeea9643c0141e5c398b09484bd/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/5482016/2a0000017cc104321b6b29137d55bc04b91d/XXL_height"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/15344916/2a00000196e8cccdc62ad481b43cc0e25d06/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
